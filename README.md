@@ -26,8 +26,8 @@ PhD candidate in ECE, Baylor University · graduating August 2027 · ex-Apple, A
 
 <table>
 <tr>
-<td width="50%"><img src="assets/loadpull-bench.png" alt="Load-pull measurement bench with a low-cost switch tuner beside a conventional Maury tuner"></td>
-<td width="50%"><img src="assets/array-testbed.png" alt="Outdoor phased-array testbed with RFSoC, turntable, VNA, horn antenna, and spectrum analyzer"></td>
+<td width="50%"><img src="assets/LoadPullBench.png" alt="Load-pull measurement bench with a low-cost switch tuner beside a conventional Maury tuner"></td>
+<td width="50%"><img src="assets/DirectionalModulationTestbed.png" alt="Outdoor phased-array testbed with RFSoC, turntable, VNA, horn antenna, and spectrum analyzer"></td>
 </tr>
 <tr>
 <td><sub>Where the models meet real data: a ~$100 low-cost switch tuner on the same bench as a conventional Maury tuner.</sub></td>
@@ -58,7 +58,7 @@ Full list on [Google Scholar](https://scholar.google.com/citations?user=OVk4Bn8A
 **ML:** TensorFlow, generative adversarial networks, Bayesian optimization, time series analysis, LLMs · **Hardware and lab:** load-pull, phased arrays, RFSoC/FPGA, vector network and spectrum analyzers, ADS
 
 <details>
-<summary><b>🎮 Side quests</b></summary>
+<b>🎮 Side quests</b>
 
 - Senior design: GPS-denied multi-sensor fusion localization system
   - Dead-reckoning subsystem with Python logger and ROS controls ([code](https://github.com/JonathanSwindell/Dead-Reckoning-Subsystem-for-a-Multi-Sensor-Fusion-Localization-System-))
