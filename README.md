@@ -57,7 +57,6 @@ Full list on [Google Scholar](https://scholar.google.com/citations?user=OVk4Bn8A
 
 **ML:** TensorFlow, generative adversarial networks, Bayesian optimization, time series analysis, LLMs · **Hardware and lab:** load-pull, phased arrays, RFSoC/FPGA, vector network and spectrum analyzers, ADS
 
-<details>
 <b>🎮 Side quests</b>
 
 - Senior design: GPS-denied multi-sensor fusion localization system
@@ -67,4 +66,3 @@ Full list on [Google Scholar](https://scholar.google.com/citations?user=OVk4Bn8A
 - Undergraduate honors thesis: real-time wearable bioimpedance monitoring of lower-leg edema (94% activity-state classification accuracy) ([thesis](https://louis.uah.edu/cgi/viewcontent.cgi?article=1837&context=honors-capstones))
 - 🚀 B.S. in Computer Engineering, The University of Alabama in Huntsville, 2023. Proudly from rocket city ([Huntsville, AL](https://www.huntsville.org/blog/list/post/how-huntsville-al-earned-the-name-rocket-city/)). Go Chargers!
 
-</details>
